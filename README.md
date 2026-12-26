@@ -6,8 +6,16 @@ The first author and third author are from Shanghai University of Finance and Ec
 
 ## Paper
 
+- [Full Paper (PDF)](<./Tight Query Bounds and Polynomial Separations for Finding Stationary Points in Fixed Dimension.pdf>)
 - arXiv: Submitted on December 26, 2026.
   Public announcement pending.
+
+## Version History
+
+- December 26, 2026: Initial public release on GitHub.
+- December 26, 2026: Submitted to arXiv.
+- December 26, 2026: Updated manuscript with refined proofs
+  and improved exposition.  
 
 ## Abstract
 
