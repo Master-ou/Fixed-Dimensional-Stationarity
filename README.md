@@ -6,7 +6,6 @@ The first author and third author are from Shanghai University of Finance and Ec
 
 ## Paper
 
-- [Full paper (PDF)](./paper.pdf)
 - arXiv: Submitted on December 26, 2026.
   Public announcement pending.
 
