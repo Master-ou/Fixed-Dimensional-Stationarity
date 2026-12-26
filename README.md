@@ -1,4 +1,4 @@
-# Tight-Query-Bounds-and-Polynomial-Separations-for-Finding-Stationary-Points-in-Fixed-Dimension-
+# Finding Stationary Points in Fixed Dimension: The Optimality of Gradient Descent and the Power of Randomization
 
 **Authors:** Weiming Ou, Andrea Paudice, Xiao Wang
 
@@ -6,9 +6,7 @@ The first author and third author are from Shanghai University of Finance and Ec
 
 ## Paper
 
-- [Full Paper (PDF)](<./Tight Query Bounds and Polynomial Separations for Finding Stationary Points in Fixed Dimension.pdf>)
-- arXiv: Submitted on December 26, 2026.
-  Public announcement pending.
+- [Full Paper (PDF)](<./Finding Stationary Points in Fixed Dimension-The Optimality of Gradient Descent and the Power of Randomization.pdf>)
 
 ## Version History
 
