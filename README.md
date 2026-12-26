@@ -2,6 +2,8 @@
 
 **Authors:** Weiming Ou, Andrea Paudice, Xiao Wang
 
+The first author and third author are from Shanghai University of Finance and Economics, while the second author is from Aarhus University.
+
 ## Paper
 
 - [Full paper (PDF)](./paper.pdf)
